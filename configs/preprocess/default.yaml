@@ -1,0 +1,11 @@
+cohorts: ["healthy_ct", "aaa_ct"]
+output_root: ${paths.interim_root}/ct_preprocessed
+target_orientation: RAS
+target_spacing_mm: [1.0, 1.0, 1.0]
+resample_to_target_spacing: true
+apply_intensity_clip: true
+intensity_clip_hu: [-200, 400]
+image_interpolator: linear
+mask_interpolator: nearest
+output_image_extension: .nii.gz
+overwrite_existing: true

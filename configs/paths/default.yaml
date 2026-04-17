@@ -1,0 +1,9 @@
+repo_root: ${hydra:runtime.cwd}
+data_root: ${paths.repo_root}/data
+curation_root: ${paths.data_root}/curation
+manifests_root: ${paths.data_root}/manifests/generated
+raw_root: ${paths.data_root}/raw
+interim_root: ${paths.data_root}/interim
+processed_root: ${paths.data_root}/processed
+synthetic_root: ${paths.data_root}/synthetic
+output_root: ${paths.repo_root}/outputs

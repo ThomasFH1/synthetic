@@ -1,0 +1,23 @@
+cohorts:
+  aaa_ct:
+    manifest_path: ${paths.manifests_root}/aaa_ct.csv
+    images_dir: ${paths.raw_root}/aaa_ct/images
+    labels_dir: ${paths.raw_root}/aaa_ct/labels
+    label_required: true
+    label_suffixes: ["_sac", "_mask", "_label"]
+  healthy_ct:
+    manifest_path: ${paths.manifests_root}/healthy_ct.csv
+    images_dir: ${paths.raw_root}/healthy_ct/images
+    labels_dir: ${paths.raw_root}/healthy_ct/labels_optional
+    label_required: false
+    label_suffixes: ["_label", "_mask", "_sac"]
+  aaa_meshes:
+    manifest_path: ${paths.manifests_root}/aaa_meshes.csv
+    meshes_dir: ${paths.raw_root}/aaa_meshes/stl
+    mesh_suffixes: ["_outer_sac", "_sac", "_mesh"]
+
+image_extensions: [".nii.gz", ".nii", ".mha", ".mhd", ".nrrd"]
+mesh_extensions: [".stl"]
+
+validation:
+  fail_on_error: true

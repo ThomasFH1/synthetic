@@ -1,0 +1,20 @@
+defaults:
+  - paths: default
+  - data: default
+  - preprocess: default
+  - _self_
+
+project:
+  name: aaa_synth
+
+logging:
+  level: INFO
+
+seed: 42
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.output_root}/${hydra.job.name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+  output_subdir: hydra

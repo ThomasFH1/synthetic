@@ -1,0 +1,51 @@
+sources:
+  btcv:
+    drop_name: Beyond the cranial vault
+    source_name: beyond_the_cranial_vault
+  ous:
+    drop_name: segmentation_new
+    source_name: ous_segmentation_new
+  mesh:
+    drop_name: 3d_models
+    source_name: beyond_the_cranial_vault_3d_models
+
+btcv:
+  training_images_subdir: RawData/Training/img
+  training_labels_subdir: RawData/Training/label
+  testing_images_subdir: RawData/Testing/img
+  training_images_output_dir: ${paths.raw_root}/healthy_ct/images/btcv/training
+  training_labels_output_dir: ${paths.raw_root}/healthy_ct/labels_optional/btcv/training
+  testing_images_output_dir: ${paths.raw_root}/healthy_ct/images/btcv/testing
+  managed_output_dirs:
+    - ${paths.raw_root}/healthy_ct/images/btcv
+    - ${paths.raw_root}/healthy_ct/labels_optional/btcv
+
+ous:
+  policy_path: ${paths.curation_root}/ous_case_policy.csv
+  inventory_csv_path: ${paths.manifests_root}/ous_case_inventory.csv
+  inventory_json_path: ${paths.manifests_root}/ous_case_inventory.json
+  managed_output_dirs:
+    - ${paths.raw_root}/healthy_ct/images/ous
+    - ${paths.raw_root}/healthy_ct/labels_optional/ous
+    - ${paths.raw_root}/aaa_ct/images/ous
+    - ${paths.raw_root}/aaa_ct/labels/ous
+  status_rules:
+    healthy:
+      image_output_dir: ${paths.raw_root}/healthy_ct/images/ous
+      label_output_dir: ${paths.raw_root}/healthy_ct/labels_optional/ous
+      label_suffix: _label.nrrd
+    aaa:
+      image_output_dir: ${paths.raw_root}/aaa_ct/images/ous
+      label_output_dir: ${paths.raw_root}/aaa_ct/labels/ous
+      label_suffix: _sac.nrrd
+
+mesh:
+  meshes_subdir: meshes
+  centerlines_subdir: centerlines
+  mesh_output_dir: ${paths.raw_root}/aaa_meshes/stl/beyond_the_cranial_vault
+  centerline_output_dir: ${paths.raw_root}/aaa_meshes/centerlines/beyond_the_cranial_vault
+  managed_output_dirs:
+    - ${paths.raw_root}/aaa_meshes/stl/beyond_the_cranial_vault
+    - ${paths.raw_root}/aaa_meshes/centerlines/beyond_the_cranial_vault
+
+summary_path: ${paths.manifests_root}/local_organization_summary.json

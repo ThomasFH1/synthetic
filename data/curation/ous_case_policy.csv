@@ -1,0 +1,41 @@
+case_id,status,note
+0,unsegmented,No exported NRRD image-label pair yet
+1,aaa,AAA porto
+2,aaa,Provisional AAA non-contrast classification; confirm later
+3,aaa,AAA
+4,aaa,AAA arterial phase
+5,pending_review,Hold until manually reviewed
+6,unsegmented,No exported NRRD image-label pair yet
+7,healthy,Normal aorta in portovenous phase
+8,aaa,Non-ruptured AAA in arterial phase
+9,exclude,Exclude until image-mask geometry mismatch is corrected
+10,healthy,Normalkalibret aorta in portovenous phase
+11,healthy,Normal aorta with calcification
+12,healthy,Normalkalibret aorta with wall calcification
+13,healthy,Normal aorta portovenous phase
+14,healthy,Normal calibrated aorta portovenous phase
+15,healthy,Normalkalibret aorta portovenous phase
+16,healthy,Normal aorta portovenous phase
+17,healthy,Normal aorta portovenous phase
+18,healthy,Normal aorta with mild calcification portovenous phase
+19,healthy,Normalkalibret aorta with calcification portovenous phase
+20,aaa,Venous AAA
+21,aaa,Arterial AAA
+22,aaa,AAA portovenous
+23,aaa,Large AAA venous phase
+24,aaa,AAA venous phase with calcium and thrombus
+25,unsegmented,No exported NRRD image-label pair yet
+26,aaa,AAA venous axial projection
+27,unsegmented,No exported NRRD image-label pair yet
+28,unsegmented,No exported NRRD image-label pair yet
+29,unsegmented,No exported NRRD image-label pair yet
+30,unsegmented,No exported NRRD image-label pair yet
+31,unsegmented,No exported NRRD image-label pair yet
+32,unsegmented,No exported NRRD image-label pair yet
+33,unsegmented,No exported NRRD image-label pair yet
+34,unsegmented,No exported NRRD image-label pair yet
+35,unsegmented,No exported NRRD image-label pair yet
+36,unsegmented,No exported NRRD image-label pair yet
+37,unsegmented,No exported NRRD image-label pair yet
+38,unsegmented,No exported NRRD image-label pair yet
+39,unsegmented,No exported NRRD image-label pair yet

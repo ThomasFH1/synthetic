@@ -1,0 +1,3 @@
+image_format: nii.gz
+compression: true
+write_provenance_json: true

@@ -1,0 +1,3 @@
+mesh_loader: trimesh
+voxelization_backend: trimesh
+fill_interior: true

@@ -1,0 +1,3 @@
+backend: baseline_placeholder
+host_selection: manifest_driven
+metadata_level: full
